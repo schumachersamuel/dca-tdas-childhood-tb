@@ -1,0 +1,24 @@
+"prevalence","best_strategy","from","to"
+0.01,"Treat everyone",0.001,0.003
+0.01,"Brazilian MoH score",0.0035,0.007
+0.01,"Stegen-Toledo score",0.0075,0.0335
+0.01,"Treat no one",0.034,0.6
+0.03,"Treat everyone",0.001,0.0095
+0.03,"Brazilian MoH score",0.01,0.0215
+0.03,"Stegen-Toledo score",0.022,0.0965
+0.03,"Treat no one",0.097,0.6
+0.05,"Treat everyone",0.001,0.0165
+0.05,"Brazilian MoH score",0.017,0.0365
+0.05,"Stegen-Toledo score",0.037,0.154
+0.05,"Treat no one",0.1545,0.6
+0.1,"Treat everyone",0.001,0.0345
+0.1,"Brazilian MoH score",0.035,0.0745
+0.1,"Stegen-Toledo score",0.075,0.278
+0.1,"Treat no one",0.2785,0.6
+0.2,"Treat everyone",0.001,0.0745
+0.2,"Brazilian MoH score",0.075,0.1535
+0.2,"Stegen-Toledo score",0.154,0.464
+0.2,"Treat no one",0.4645,0.6
+0.384,"Treat everyone",0.001,0.1675
+0.384,"Brazilian MoH score",0.168,0.311
+0.384,"Stegen-Toledo score",0.3115,0.6
